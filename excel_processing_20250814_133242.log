@@ -1,0 +1,48 @@
+2025-08-14 13:32:42,882 - INFO - Starting Excel processing script...
+2025-08-14 13:32:42,894 - INFO - Found 4 Excel files to process.
+2025-08-14 13:32:42,894 - INFO - Processing: Raw UTM\555GN-CGC-301-4''-B1-EWCM8 (UTM-1223).xlsx
+2025-08-14 13:32:50,761 - INFO - Extracting header data from Sheet1...
+2025-08-14 13:32:50,773 - INFO - Sheet1 data range determined: rows 24 to 756
+2025-08-14 13:32:50,782 - INFO - Aggregated data for 157 unique joints from Sheet1.
+2025-08-14 13:32:50,782 - INFO - Extracting data from Sheet2...
+2025-08-14 13:32:50,789 - INFO - Sheet2 data range determined: rows 11 to 169
+2025-08-14 13:32:50,790 - INFO - Calculating inspection rate ratios...
+2025-08-14 13:32:50,791 - INFO - NPS size: 4.0, using divisor: 4
+2025-08-14 13:32:50,801 - INFO - Calculated inspection rates for 157 joints.
+2025-08-14 13:32:50,809 - INFO - Extracted 159 rows of data from 555GN-CGC-301-4''-B1-EWCM8 (UTM-1223).xlsx
+2025-08-14 13:32:51,005 - INFO - Successfully saved results to: Output UTM\555GN-CGC-301-4''-B1-EWCM8 (UTM-1223).xlsx
+2025-08-14 13:32:51,005 - INFO - Processing: Raw UTM\558SE-CGC-101-16''-B1-CVC08 (UTM-1123).xlsx
+2025-08-14 13:32:57,830 - INFO - Extracting header data from Sheet1...
+2025-08-14 13:32:57,835 - INFO - Sheet1 data range determined: rows 24 to 83
+2025-08-14 13:32:57,838 - INFO - Aggregated data for 20 unique joints from Sheet1.
+2025-08-14 13:32:57,838 - INFO - Extracting data from Sheet2...
+2025-08-14 13:32:57,845 - INFO - Sheet2 data range determined: rows 11 to 30
+2025-08-14 13:32:57,846 - INFO - Calculating inspection rate ratios...
+2025-08-14 13:32:57,846 - INFO - NPS size: 6.0, using divisor: 4
+2025-08-14 13:32:57,847 - INFO - Calculated inspection rates for 20 joints.
+2025-08-14 13:32:57,852 - INFO - Extracted 20 rows of data from 558SE-CGC-101-16''-B1-CVC08 (UTM-1123).xlsx
+2025-08-14 13:32:57,889 - INFO - Successfully saved results to: Output UTM\558SE-CGC-101-16''-B1-CVC08 (UTM-1123).xlsx
+2025-08-14 13:32:57,889 - INFO - Processing: Raw UTM\8111GN-PF-302-24''-B4-EWCF5 (UTM-0224).xlsx
+2025-08-14 13:33:09,034 - INFO - Extracting header data from Sheet1...
+2025-08-14 13:33:09,057 - INFO - Sheet1 data range determined: rows 24 to 977
+2025-08-14 13:33:09,075 - INFO - Aggregated data for 126 unique joints from Sheet1.
+2025-08-14 13:33:09,075 - INFO - Extracting data from Sheet2...
+2025-08-14 13:33:09,086 - INFO - Sheet2 data range determined: rows 11 to 153
+2025-08-14 13:33:09,086 - INFO - Calculating inspection rate ratios...
+2025-08-14 13:33:09,086 - INFO - NPS size: 24.0, using divisor: 6
+2025-08-14 13:33:09,113 - INFO - Calculated inspection rates for 126 joints.
+2025-08-14 13:33:09,123 - INFO - Extracted 126 rows of data from 8111GN-PF-302-24''-B4-EWCF5 (UTM-0224).xlsx
+2025-08-14 13:33:09,340 - INFO - Successfully saved results to: Output UTM\8111GN-PF-302-24''-B4-EWCF5 (UTM-0224).xlsx
+2025-08-14 13:33:09,340 - INFO - Processing: Raw UTM\815GN-PF-301-30''-C3-EWCN2 (UTM-0622).xlsx
+2025-08-14 13:33:18,591 - INFO - Extracting header data from Sheet1...
+2025-08-14 13:33:18,601 - INFO - Sheet1 data range determined: rows 24 to 40
+2025-08-14 13:33:18,604 - INFO - Aggregated data for 3 unique joints from Sheet1.
+2025-08-14 13:33:18,605 - INFO - Extracting data from Sheet2...
+2025-08-14 13:33:18,608 - INFO - Sheet2 data range determined: rows 11 to 13
+2025-08-14 13:33:18,608 - INFO - Calculating inspection rate ratios...
+2025-08-14 13:33:18,609 - INFO - NPS size: 30.0, using divisor: 6
+2025-08-14 13:33:18,609 - INFO - Calculated inspection rates for 3 joints.
+2025-08-14 13:33:18,614 - INFO - Extracted 3 rows of data from 815GN-PF-301-30''-C3-EWCN2 (UTM-0622).xlsx
+2025-08-14 13:33:18,649 - INFO - Successfully saved results to: Output UTM\815GN-PF-301-30''-C3-EWCN2 (UTM-0622).xlsx
+2025-08-14 13:33:18,649 - INFO - --- Processing Complete ---
+2025-08-14 13:33:18,649 - INFO - Summary: 4 files succeeded, 0 files failed.

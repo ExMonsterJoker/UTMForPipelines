@@ -1,0 +1,66 @@
+2025-08-14 11:21:53,559 - INFO - Starting Excel processing script...
+2025-08-14 11:21:53,564 - INFO - Found 5 Excel files to process.
+2025-08-14 11:21:53,564 - INFO - Processing: Raw UTM\555GN-CGC-301-4''-B1-EWCM8 (UTM-1223).xlsx
+2025-08-14 11:22:05,106 - INFO - Extracting header data from Sheet1...
+2025-08-14 11:22:05,125 - INFO - Sheet1 data range determined: rows 24 to 756
+2025-08-14 11:22:05,136 - INFO - Aggregated data for 157 unique joints from Sheet1.
+2025-08-14 11:22:05,137 - INFO - Extracting data from Sheet2...
+2025-08-14 11:22:05,146 - INFO - Sheet2 data range determined: rows 11 to 169
+2025-08-14 11:22:05,147 - INFO - Calculating inspection rate ratios...
+2025-08-14 11:22:05,148 - INFO - NPS size: 4.0, using divisor: 4
+2025-08-14 11:22:05,163 - INFO - Calculated inspection rates for 157 joints.
+2025-08-14 11:22:05,174 - INFO - Extracted 159 rows of data from 555GN-CGC-301-4''-B1-EWCM8 (UTM-1223).xlsx
+2025-08-14 11:22:05,464 - INFO - Successfully saved results to: Output UTM\555GN-CGC-301-4''-B1-EWCM8 (UTM-1223).xlsx
+2025-08-14 11:22:05,464 - INFO - Processing: Raw UTM\558SE-CGC-101-16''-B1-CVC08 (UTM-1123).xlsx
+2025-08-14 11:22:15,210 - INFO - Extracting header data from Sheet1...
+2025-08-14 11:22:15,213 - INFO - Sheet1 data range determined: rows 24 to 83
+2025-08-14 11:22:15,216 - INFO - Aggregated data for 20 unique joints from Sheet1.
+2025-08-14 11:22:15,217 - INFO - Extracting data from Sheet2...
+2025-08-14 11:22:15,224 - INFO - Sheet2 data range determined: rows 11 to 30
+2025-08-14 11:22:15,224 - INFO - Calculating inspection rate ratios...
+2025-08-14 11:22:15,224 - INFO - NPS size: 6.0, using divisor: 4
+2025-08-14 11:22:15,226 - INFO - Calculated inspection rates for 20 joints.
+2025-08-14 11:22:15,232 - INFO - Extracted 20 rows of data from 558SE-CGC-101-16''-B1-CVC08 (UTM-1123).xlsx
+2025-08-14 11:22:15,301 - INFO - Successfully saved results to: Output UTM\558SE-CGC-101-16''-B1-CVC08 (UTM-1123).xlsx
+2025-08-14 11:22:15,302 - INFO - Processing: Raw UTM\8111GN-PF-302-24''-B4-EWCF5 (UTM-0224).xlsx
+2025-08-14 11:22:27,665 - INFO - Extracting header data from Sheet1...
+2025-08-14 11:22:27,679 - INFO - Sheet1 data range determined: rows 24 to 977
+2025-08-14 11:22:27,691 - INFO - Aggregated data for 126 unique joints from Sheet1.
+2025-08-14 11:22:27,692 - INFO - Extracting data from Sheet2...
+2025-08-14 11:22:27,701 - INFO - Sheet2 data range determined: rows 11 to 153
+2025-08-14 11:22:27,701 - INFO - Calculating inspection rate ratios...
+2025-08-14 11:22:27,701 - INFO - NPS size: 24.0, using divisor: 6
+2025-08-14 11:22:27,723 - INFO - Calculated inspection rates for 126 joints.
+2025-08-14 11:22:27,734 - INFO - Extracted 126 rows of data from 8111GN-PF-302-24''-B4-EWCF5 (UTM-0224).xlsx
+2025-08-14 11:22:27,915 - INFO - Successfully saved results to: Output UTM\8111GN-PF-302-24''-B4-EWCF5 (UTM-0224).xlsx
+2025-08-14 11:22:27,916 - INFO - Processing: Raw UTM\815GN-PF-301-30''-C3-EWCN2 (UTM-0622).xlsx
+2025-08-14 11:22:37,599 - INFO - Extracting header data from Sheet1...
+2025-08-14 11:22:37,614 - INFO - Sheet1 data range determined: rows 24 to 40
+2025-08-14 11:22:37,619 - INFO - Aggregated data for 3 unique joints from Sheet1.
+2025-08-14 11:22:37,619 - INFO - Extracting data from Sheet2...
+2025-08-14 11:22:37,623 - INFO - Sheet2 data range determined: rows 11 to 13
+2025-08-14 11:22:37,624 - INFO - Calculating inspection rate ratios...
+2025-08-14 11:22:37,624 - INFO - NPS size: 30.0, using divisor: 6
+2025-08-14 11:22:37,625 - INFO - Calculated inspection rates for 3 joints.
+2025-08-14 11:22:37,633 - INFO - Extracted 3 rows of data from 815GN-PF-301-30''-C3-EWCN2 (UTM-0622).xlsx
+2025-08-14 11:22:37,675 - INFO - Successfully saved results to: Output UTM\815GN-PF-301-30''-C3-EWCN2 (UTM-0622).xlsx
+2025-08-14 11:22:37,676 - INFO - Processing: Raw UTM\~$558SE-CGC-101-16''-B1-CVC08 (UTM-1123).xlsx
+2025-08-14 11:22:37,676 - ERROR - An unexpected error occurred while processing Raw UTM\~$558SE-CGC-101-16''-B1-CVC08 (UTM-1123).xlsx: [Errno 13] Permission denied: "Raw UTM\\~$558SE-CGC-101-16''-B1-CVC08 (UTM-1123).xlsx"
+Traceback (most recent call last):
+  File "D:\Stuff\UTMforPipeline\UTMForPipeline.py", line 123, in process_excel_file
+    workbook = openpyxl.load_workbook(file_path, data_only=True)
+  File "D:\Stuff\UTMforPipeline\.venv\Lib\site-packages\openpyxl\reader\excel.py", line 346, in load_workbook
+    reader = ExcelReader(filename, read_only, keep_vba,
+                         data_only, keep_links, rich_text)
+  File "D:\Stuff\UTMforPipeline\.venv\Lib\site-packages\openpyxl\reader\excel.py", line 123, in __init__
+    self.archive = _validate_archive(fn)
+                   ~~~~~~~~~~~~~~~~~^^^^
+  File "D:\Stuff\UTMforPipeline\.venv\Lib\site-packages\openpyxl\reader\excel.py", line 95, in _validate_archive
+    archive = ZipFile(filename, 'r')
+  File "D:\miniconda\Lib\zipfile\__init__.py", line 1367, in __init__
+    self.fp = io.open(file, filemode)
+              ~~~~~~~^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: "Raw UTM\\~$558SE-CGC-101-16''-B1-CVC08 (UTM-1123).xlsx"
+2025-08-14 11:22:37,752 - ERROR - No data was extracted from Raw UTM\~$558SE-CGC-101-16''-B1-CVC08 (UTM-1123).xlsx. It may be invalid or missing required data.
+2025-08-14 11:22:37,752 - INFO - --- Processing Complete ---
+2025-08-14 11:22:37,752 - INFO - Summary: 4 files succeeded, 1 files failed.

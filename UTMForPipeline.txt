@@ -1,0 +1,111 @@
+import openpyxl
+
+
+Sheet1 = "TEMPALTE INSPEKSI"
+Sheet2 = "Visual"
+Inpuf_Folder = "Raw UTM"
+Ouput_Folder = "Output UTM"
+
+
+Load Excel in 'Input Folder'
+Output Excel in 'Output Folder'
+Output Excel has same name as input excel
+
+Sheet 1
+Sheet1_Header_area = B2:AC23
+
+Data needed to be extracted 
+- Inspection Date : find cell that contain 'Finish' in Sheet1_Header_area, pick value from right side cell (same row, +1 column)
+- Year Built : find cell that contain 'ESTIMATE YEAR BUILT' in Sheet1_Header_area, pick value from right side cell (same row, +2 column)
+- Pipe Material : find cell that contain 'PIPE MATERIAL' in Sheet1_Header_area, pick value from right side cell (same row, +2 column)
+- Total Joint : find cell that contain 'RAW DATA INPUT' in Sheet1_Header_area, pick value from right side cell (same row, +2 column)
+- NPS : find cell that contain 'NOMINAL PIPE SIZE' in Sheet1_Header_area, pick value from right side cell (same row, +2 column)
+
+Sheet1_data_area = 
+    Column B to Column where 'REMARKS' value on Sheet1_Header_area
+    Start Row : Start row is cell that contain value '1' in column B
+    End Row : in column B, scan from 'Start Row' to find value of 'Total Joint', if found keep sacn until found 5 cell doesnt contain 'Total Joint'. Keep last cell contain 'Total Joint' as End Row
+
+Data needed to be extracted 
+- collect all cell in column B from 'Start Row' to 'End Row', returin unique value only
+- Find cell contain 'MINIMUM THICKNESS' in Sheet1_Header_area
+- FInd minimum value for each unique value cell in column B
+    - In column B tehre will be value (comma represented separate row) : 1, 1, 1, 2, 2, 3, 3, 3.
+    - Foe each unique value in column B (e.g. 1, 2, 3) i want to find minimum value of 'MINIMUM THICKNESS', if there is multiple value in column B, find the most minimal
+- Joint Types, Find cell contain 'JOINT TYPES' in Sheet1_Header_area
+    - do same with 'minimum value' but i want you to find unique value only, concatenate them with ','. (e.g. PIPE, ELBOW90)
+- North Coordinate, FInd cell contain 'NORTH' in Sheet1_Header_area
+    - do same with Joint Types
+- East Coordinate, FInd cell contain 'EAST' in Sheet1_Header_area
+    - Do same with Joint Types
+- Find cell contain 1, 2, 3, 4, so on until 12 in Sheet1_Header_area
+    -
+
+
+
+
+Sheet 2
+Sheet2_Header_area = A1:AC11
+
+Data that needed to be extracted
+- Total Length (m) : find cell that contain 'Total Length (m)' in Sheet2_Header_area, pick value from right side cell (same row, +5 column)
+
+Sheet2_data_area = 
+    Column A to column Column where 'REMARKS' value on Sheet2_Header_area
+    Start Row : Find in column A cell that contain value '1'
+    End Row : scan in column A cell that contain value 'Total Joint' from sheet 1
+    
+Data Needed to be extracted
+- Joint No : extract all value in column A from 'Start Row' to 'End Row'
+- Diameter : extract all value in column B from 'Start Row' to 'End Row'
+- Pipe Span : extract all value in column (scan Sheet2_Header_area, find cell that contain 'Pipe Span') from 'Start Row' to 'End Row'
+- Length : extract all value in column right side of 'Pipe Span' from 'Start Row' to 'End Row'
+- Remarks : extract all value in column (scan Sheet2_Header_area, find cell that contain 'REMARKS') from 'Start Row' to 'End Row'
+- Position 
+    - scan Sheet2_Header_area, find cell that contain 'Above Ground', 'Lay Down', and 'Under Ground'
+    - sacn each column from 'Start Row' to 'End Row'
+    - If in that row you find '√' in 'Above Ground' return 'Aboveground'
+    - If in that row you find '√' in 'Lay Down' return 'Soil-to-air/water'
+    - If in that row you find '√' in 'Under Ground' return 'Buried'
+- extract all value from 'Start Row' to 'End Row' on these column (all in Sheet2_Header_area, many of cell will be empty)
+    - 'Double Pipe \n/Condom' 
+    - Wrap
+    - Coating
+    - Un standart
+    - Painting
+    - Corr
+    - Sleeve
+    - Clamp
+    - Isolation
+    - Condom
+    
+Return table with these column
+- Name of file (name of excel)
+- Inspection Date
+- Year built
+- Pipe Material
+- Total Joint
+- Joint No
+- Minimum Thickness
+- Joint Types
+- North Coordinate
+- East Coordinate
+- Total Length
+- Diameter
+- Pipe Span
+- Length
+- Remarks
+- Position
+- 'Double Pipe \n/Condom' 
+- Wrap
+- Coating
+- Un standart
+- Painting
+- Corr
+- Sleeve
+- Clamp
+- Isolation
+- Condom
+
+
+
